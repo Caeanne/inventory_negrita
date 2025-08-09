@@ -1,0 +1,333 @@
+/* Admin Dashboard Styles */
+#dashboardMainContainer {
+    display: flex;
+    flex-direction: row;
+    position: relative;
+}
+
+html {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+div.dashboard_sidebar {
+    width: 20%;
+    height: 100vh;
+    background: #410101;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.2);
+    border: none;
+    transition: all 0.3s ease;
+}
+
+div.dashboard_content_container {
+    width: 80%;
+    background: #f3f5f7;
+    transition: all 0.3s ease;
+}
+
+h5.dashboard_logo {
+    padding-top: 50px;
+    padding-bottom: 10px;
+    color: goldenrod;
+    text-align: center;
+    font-size: 40px;
+    transition: all 0.3s ease;
+}
+
+div.dashboard_sidebar_user img {
+    width: 90px;
+    display: block;
+    border-radius: 50%;
+    border: 3px solid goldenrod;
+    margin-left: auto;
+    margin-right: auto;
+    transition: all 0.3s ease;
+}
+
+div.dashboard_sidebar_user {
+    text-align: center;
+}
+
+div.dashboard_sidebar_user span {
+    font-size: 20px;
+    color: white;
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+/* === EDIT PROFILE IMAGE BUTTON === */
+.user-image-wrapper {
+    position: relative;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.edit-profile-btn {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background-color: goldenrod;
+    color: #410101;
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 50%;
+    padding: 6px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    width: 30px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.edit-profile-btn i {
+    margin: 0;
+    font-size: 14px;
+}
+
+.edit-profile-btn:hover {
+    background-color: #daa520;
+    color: white;
+}
+/* === END EDIT PROFILE IMAGE BUTTON === */
+
+ul.dashboard_menu_list {
+    padding: 15px 25px;
+    font-size: 16px;
+    text-transform: uppercase;
+    list-style: none;
+    margin: 0;
+    text-align: left;
+}
+
+ul.dashboard_menu_list li.liMainMenu {
+    margin-bottom: 10px;
+    padding: 5px 0;
+    position: relative;
+}
+
+ul.dashboard_menu_list li.liMainMenu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 10px 15px;
+}
+
+ul.dashboard_menu_list li.liMainMenu a i {
+    width: 20px;
+    text-align: center;
+    margin-right: 15px;
+    font-size: 25px;
+}
+
+ul.dashboard_menu_list li.liMainMenu a span.menuText {
+    text-align: left;
+}
+
+ul.dashboard_menu_list li.liMainMenu.menuActive {
+    background: #b99b9b46;
+    border-radius: 15px;
+    color: #fff;
+}
+
+ul.dashboard_menu_list li:hover {
+    background: #5e0202;
+    color: #fff;
+    border-radius: 15px;
+    transition: 0.3s all;
+}
+
+div.dashboard_topNav {
+    background: #fff;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+div.dashboard_topNav a {
+    color: #848383;
+    font-size: 18px;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+}
+
+a#logoutBtn {
+    float: right;
+}
+
+div.dashboard_content {
+    padding: 15px 10px 10px 10px;
+}
+
+div.dashboard_content_main {
+    background: #fff;
+    min-height: 840px;
+    height: 100%;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+/* Submenu styles */
+a.subMenuLink {
+    padding-left: 25px !important;
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+    text-transform: none;
+    font-size: 15px !important;
+}
+
+a.subMenuLink i {
+    font-size: 16px !important;
+    width: 16px !important;
+}
+
+ul.subMenus {
+    background: #530101;
+    border-radius: 15px;
+    display: none;
+}
+
+i.mainMenuIconArrow {
+    float: right !important;
+    font-size: 18px !important;
+    margin-top: 6px !important;
+    margin-left: 17px !important;
+}
+
+/* Search Bar styles */
+.search-container {
+    margin: 15px 0;
+    width: 100%;
+    max-width: 350px;
+    margin-left: auto;
+    margin-right: 0;
+}
+
+.search-form {
+    display: flex;
+    width: 90%;
+    margin-left: auto;
+}
+
+.search-input {
+    flex: 1;
+    padding: 6px 10px;
+    font-size: 14px;
+    border: 2px solid #e0e0e0;
+    border-right: none;
+    border-radius: 4px 0 0 4px;
+    background-color: #f9f9f9;
+    transition: all 0.3s;
+    outline: none;
+    height: 40px;
+    line-height: 1;
+}
+
+.search-input:focus {
+    border-color: #410101;
+    background-color: #fff;
+    box-shadow: 0 0 0 1px rgba(66, 133, 244, 0.1);
+}
+
+.search-button {
+    padding: 0 12px;
+    background-color: #410101;
+    border: 2px solid #410101;
+    border-radius: 0 4px 4px 0;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-button:hover {
+    background-color: #800d0d;
+    border-color: #800d0d;
+}
+
+/* User list */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #cacaca;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #410101;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.users table {
+    border-collapse: collapse;
+}
+
+.users th, .users td {
+    border: 1px solid #cacaca;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    #dashboardMainContainer {
+        flex-direction: column;
+    }
+
+    div.dashboard_sidebar {
+        width: 100%;
+        height: auto;
+        min-height: auto;
+    }
+
+    div.dashboard_content_container {
+        width: 100%;
+    }
+}
+
+/* Collapsed sidebar */
+.sidebar-collapsed div.dashboard_sidebar {
+    width: 80px;
+}
+
+.sidebar-collapsed ul.dashboard_menu_list li a i {
+    font-size: 24px;
+    margin-right: 0;
+}
+
+.sidebar-collapsed ul.dashboard_menu_list li a span.menuText {
+    display: none;
+}
+
+.sidebar-collapsed ul.dashboard_menu_list {
+    padding: 15px 10px;
+    text-align: center;
+}
+
+.sidebar-collapsed ul.dashboard_menu_list li a {
+    justify-content: center;
+}

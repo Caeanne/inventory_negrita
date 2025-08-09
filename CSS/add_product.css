@@ -1,0 +1,197 @@
+/* google font link  */
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&display=swap');
+
+/* font awesome cdn link  */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css');
+
+:root {
+   --red: #eb4d4b;
+   --black: #130f40;
+   --light-color: #999;
+   --light-bg: #eee;
+   --white: #fff;
+   --border: 0.1rem solid var(--light-color);
+   --box-shadow: 0 0.5rem 1rem rgba(0,0,0,.1);
+}
+
+*{
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   margin: 0; padding: 0;
+   box-sizing: border-box;
+   outline: none; border: none;
+   text-decoration: none;
+   scrollbar-color: var(--main-color) var(--black);
+   scrollbar-width: thin;
+}
+
+html{
+   font-size: 85%;
+   overflow-x: hidden;
+}
+
+body{
+   background-color: var(--light-bg);
+   
+}
+
+section{
+   padding: 0;
+   margin: 0 auto;
+   max-width: 1200px;
+}
+
+.heading{
+   margin-bottom: 1rem;
+   margin-top: 1rem;
+   font-size: 2.5rem;
+   color: var(--black);
+   text-transform: capitalize;
+   padding-bottom: 0.5rem;
+   text-align: center;
+   font-weight: 650;
+}
+
+.empty{
+   background-color: var(--white);
+   border: var(--border);
+   box-shadow: var(--box-shadow);
+   padding: 1.5rem;
+   font-size: 1.8rem;
+   color: var(--red);
+   text-transform: capitalize;
+   text-align: center;
+   width: 100%;
+   border-radius: .5rem;
+}
+
+.btn,
+.delete-btn,
+.option-btn{
+   display: block;
+   width: 100%;
+   height: 50px;
+    
+}
+
+.inline-btn,
+.inline--delete-btn,
+.inline--option-btn{
+   display: inline-block;
+}
+
+.btn,
+.delete-btn,
+.option-btn,
+.inline-btn,
+.inline--delete-btn,
+.inline--option-btn{
+   padding: 1rem 3rem;
+   margin-top: 1.5rem;
+   font-size: 1.4rem !important;
+   color: white;
+   cursor: pointer;
+   border-radius: .5rem;
+   border: 1px solid #999;
+   text-align: center;
+   text-transform: uppercase;
+}
+
+.btn,
+.inline-btn{
+   background-color: #410101 !important; 
+   color: white !important;
+}
+
+.option-btn,
+.inline--option-btn{
+   background-color: #f39c12 !important; /* Direct color with !important */
+   color: white !important;
+}
+
+
+.delete-btn,
+.inline--delete-btn{
+   background-color: #eb4d4b !important; /* Direct color with !important */
+   color: white !important;
+}
+
+.btn:hover,
+.delete-btn:hover,
+.option-btn:hover,
+.inline-btn:hover,
+.inline--delete-btn:hover,
+.inline--option-btn:hover{
+   background-color: #6b0606  !important; /* Direct color with !important */
+   color: white !important;
+   
+}
+
+
+.add-product form{
+   background-color: var(--white);
+   margin: 0 auto;
+   max-width: 50rem;
+   border-radius: .5rem;
+   padding: 2rem;
+   border: var(--border);
+   box-shadow: var(--box-shadow);
+}
+
+.add-product form h3{
+   font-size: 2rem;
+   color: var(--black);
+   text-transform: capitalize;
+   text-align: center;
+}
+
+.add-product form .input{
+   width: 100%;
+   border-radius: .5rem;
+   padding: 0.5rem;
+   font-size: 1.5rem;
+   color: var(--black);
+   background-color: rgb(243, 243, 243) ;
+   border: var(--border);
+}
+
+.add-product form p{
+   padding-top: 0.5rem;
+   font-size: 1.5rem;
+   color: black;
+}
+
+.add-product form p span{
+   color:#eb4d4b;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* media queries  */
+
+@media (max-width:991px){
+
+   html{
+      font-size: 55%;
+   }
+   
+}
+
+@media (max-width:450px){
+
+   html{
+      font-size: 50%;
+   }
+   
+}

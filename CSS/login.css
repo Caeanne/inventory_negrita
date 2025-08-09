@@ -1,0 +1,47 @@
+div.loginHeader {
+    margin-top: 100px;
+}
+.loginLogo {
+    width: 400px;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.loginLogo:hover {
+    transform: scale(1.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+body {
+  height: 100%;
+  background-color: #410101;
+}
+form {
+  width: 30%;
+  margin: auto;
+  padding-top: 50px;
+}
+.bg {
+  background-color: rgb(255, 255, 255);
+}
+.btn-color {
+  background-color: #410101;
+  border: none;
+  color: white;
+}
+.toggle-password {
+  cursor: pointer;
+  background-color: #f5eaea; 
+  border: 1px solid #b99b9b; 
+  color: #410101;            
+}
+input.form-control {
+  background-color: #f5eaea; 
+  border: 1px solid #b99b9b; 
+  color: #410101;            
+}
+.signup-link {
+  color: #410101;
+  font-weight: bold;
+}
